@@ -186,3 +186,15 @@ footer.ft b{color:var(--on-dark);font-weight:600}
 @media (max-width:960px){.case{grid-template-columns:1fr;gap:36px}}
 @media (max-width:620px){.caps{grid-template-columns:1fr}.caps article,.caps article:nth-child(odd){padding:18px 0}.caps .bridge{padding:18px 20px!important}}
 .case-desc{margin:0 0 4px;font-size:14.5px;line-height:1.65;color:var(--body);padding:10px 14px;background:var(--soft);border-radius:10px}
+
+/* home: 운영 서비스 한 줄 */
+.prod{display:inline-flex;align-items:center;gap:12px;margin-top:26px;padding:11px 18px;border:1px solid var(--line-dark);border-radius:12px;color:var(--on-dark-2);font-size:15px;transition:background .2s,border-color .2s}
+.prod:hover{background:rgba(255,255,255,.04);border-color:var(--on-dark-2)}
+.prod .mono{color:var(--nova);font-size:12px;letter-spacing:0;font-family:var(--font);font-weight:600}
+.prod b{color:#fff;font-weight:700;letter-spacing:.02em}
+.prod i{font-style:normal;color:var(--nova);transition:transform .2s}
+.prod:hover i{transform:translateX(4px)}
+@media (max-width:620px){.prod{flex-wrap:wrap;gap:4px 10px}}
+/* reference: 사례가 둘 이상일 때 */
+.case + .case{margin-top:64px;padding-top:56px;border-top:1px solid var(--line)}
+footer.ft a{color:var(--on-dark);border-bottom:1px solid var(--line-dark)}
