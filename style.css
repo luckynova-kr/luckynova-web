@@ -188,13 +188,16 @@ footer.ft b{color:var(--on-dark);font-weight:600}
 .case-desc{margin:0 0 4px;font-size:14.5px;line-height:1.65;color:var(--body);padding:10px 14px;background:var(--soft);border-radius:10px}
 
 /* home: 운영 서비스 한 줄 */
-.prod{display:inline-flex;align-items:center;gap:12px;margin-top:26px;padding:11px 18px;border:1px solid var(--line-dark);border-radius:12px;color:var(--on-dark-2);font-size:15px;transition:background .2s,border-color .2s}
-.prod:hover{background:rgba(255,255,255,.04);border-color:var(--on-dark-2)}
-.prod .mono{color:var(--nova);font-size:12px;letter-spacing:0;font-family:var(--font);font-weight:600}
-.prod b{color:#fff;font-weight:700;letter-spacing:.02em}
-.prod i{font-style:normal;color:var(--nova);transition:transform .2s}
-.prod:hover i{transform:translateX(4px)}
-@media (max-width:620px){.prod{flex-wrap:wrap;gap:4px 10px}}
+.prod{display:inline-flex;align-items:center;gap:14px;margin-top:44px;padding:14px 16px 14px 20px;border:1px solid rgba(255,255,255,.24);border-radius:14px;background:rgba(255,255,255,.05);color:var(--on-dark-2);font-size:15px;line-height:1.3;cursor:pointer;transition:background .2s,border-color .2s}
+.prod:hover{background:rgba(233,164,60,.1);border-color:var(--nova)}
+.prod .prod-k{color:var(--nova);font-size:12.5px;font-weight:600;padding-right:14px;border-right:1px solid rgba(255,255,255,.18)}
+.prod b{color:#fff;font-size:16px;font-weight:700;letter-spacing:.02em}
+.prod i{font-style:normal;font-size:13.5px;font-weight:600;color:var(--ink);background:var(--nova);border-radius:999px;padding:6px 13px;margin-left:8px;white-space:nowrap}
+.prod .ar{display:inline-block;transition:transform .2s}
+.prod:hover .ar{transform:translateX(3px)}
+@media (max-width:620px){.prod{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:28px;padding:14px 14px 14px 18px}.prod .prod-d{flex-basis:100%;order:4;font-size:14.5px}.prod i{order:3;margin-left:auto}
+/* 좁은 화면에서는 한 화면에 가두지 않는다: 내용이 넘치면 잘리지 않고 스크롤된다 */
+body.home{height:auto;overflow:visible}.hero{height:auto;min-height:100svh}}
 /* reference: 사례가 둘 이상일 때 */
 .case + .case{margin-top:64px;padding-top:56px;border-top:1px solid var(--line)}
 footer.ft a{color:var(--on-dark);border-bottom:1px solid var(--line-dark)}
