@@ -13,6 +13,7 @@
 - 홈페이지: https://www.luckynova.co.kr
 
 ## 하는 일
+- 업무 자동화 AX(AI 전환)에 집중합니다. 적용 업종은 해운·항만, 운송·물류, 쇼핑몰, 현장 서비스입니다.
 - 근태, 정산, 결재, 자산, 보고처럼 여러 SaaS에 나뉘어 있던 업무와 자료를 하나의 툴로 묶습니다.
 - 현장·운영, 정산·경리, 인사·근무, 자산·정비·증서, 비용 이상 탐지, 경영 보고까지 회사 업무 흐름 전체에 AI를 배치합니다.
 - 정해진 주기로 기록과 숫자를 자동 점검하고, 빠지거나 어긋난 것만 담당자와 대표에게 알립니다.
@@ -29,7 +30,7 @@
 ## 페이지
 - [솔루션](https://www.luckynova.co.kr/solutions.html): 여러 SaaS를 하나의 툴로, 묶는 업무 6가지
 - [자동 점검](https://www.luckynova.co.kr/routine.html): AI가 매일 회사를 점검하는 항목
-- [업종](https://www.luckynova.co.kr/industries.html): 해운·항만, 운송·물류, 현장 서비스
+- [업종](https://www.luckynova.co.kr/industries.html): 업무 자동화 AX와 적용 업종(해운·항만, 운송·물류, 쇼핑몰, 현장 서비스)
 - [레퍼런스](https://www.luckynova.co.kr/works.html): TUGDESK, TruftyLog, 고루라기
 - [도입 방식](https://www.luckynova.co.kr/approach.html): 도입 절차와 정부 지원사업 활용
 - [회사소개](https://www.luckynova.co.kr/company.html): 회사 정보
