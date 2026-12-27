@@ -8,12 +8,21 @@
 <meta property="og:title" content="문의 · 럭키노바 주식회사">
 <meta property="og:description" content="럭키노바 도입 상담 및 문의.">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="럭키노바">
+<meta property="og:image" content="https://www.luckynova.co.kr/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="나뉘어 있는 SaaS를 하나의 툴로, 럭키노바">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/icon-64.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="/icon-180.png">
 <meta property="og:url" content="https://www.luckynova.co.kr/contact.html">
 <link rel="canonical" href="https://www.luckynova.co.kr/contact.html">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="style.css?v=20261227a">
+<link rel="stylesheet" href="style.css?v=20261227b">
 </head>
 <body>
 <header class="hd light" id="hd"><div class="wrap">
@@ -72,7 +81,8 @@ document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();co
   const subject=`[${t}] ${v('co')} 문의`;
   const body=`회사명: ${v('co')}\n업종: ${v('ind')}\n담당자: ${v('nm')}\n연락처: ${v('ct')}\n\n자동화하고 싶은 업무:\n${v('msg')}`;
   location.href=`mailto:contact@luckynova.co.kr?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-  d.innerHTML='<b>메일 앱에서 작성된 문의를 보내 주세요.</b><p>메일 앱이 열리지 않으면 contact@luckynova.co.kr로 보내 주시면 됩니다.</p>'});
+  d.innerHTML='<b>메일 앱에서 작성된 문의를 보내 주세요.</b><p>메일 앱이 열리지 않으면 아래를 눌러 내용을 복사한 뒤 contact@luckynova.co.kr로 보내 주세요.</p><button class="copy-btn" type="button" id="all">문의 내용 복사</button>';
+  const c=document.getElementById('all');c.addEventListener('click',()=>{if(navigator.clipboard)navigator.clipboard.writeText(`${subject}\n\n${body}`).then(()=>{c.textContent='복사했습니다'},()=>{c.textContent='복사하지 못했습니다. 위 주소로 보내 주세요'})})});
 </script>
 </body>
 </html>
